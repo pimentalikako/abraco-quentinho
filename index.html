@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FADCD2" />
+
+  <!-- Título e descrição que aparecem no separador e ao partilhar o link -->
+  <!-- ✨ PERSONALIZAR: podes ajustar o título e a descrição abaixo -->
+  <title>Um Abraço Quentinho Para Ti ♡</title>
+  <meta
+    name="description"
+    content="Um cantinho feito com todo o carinho para te lembrar o quanto és especial, querida e importante."
+  />
+  <meta property="og:title" content="Um Abraço Quentinho Para Ti ♡" />
+  <meta
+    property="og:description"
+    content="Entra devagarinho. Não há pressa nenhuma — isto é só um abraço em forma de página."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Ícone de coração delicado no separador do navegador -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23C96F7B' d='M32 56.5C29.8 54.6 8 36.2 8 21.8 8 13.7 14.3 8 21.6 8c4.4 0 8.3 2.2 10.4 5.7C34.1 10.2 38 8 42.4 8 49.7 8 56 13.7 56 21.8 56 36.2 34.2 54.6 32 56.5z'/%3E%3C/svg%3E"
+  />
+
+  <!-- Tipografia elegante, suave e acolhedora (Google Fonts com fallbacks seguros) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Fundo suave com luzes quentes e corações a flutuar delicadamente -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-blob blob-peach"></span>
+    <span class="ambient-blob blob-lavender"></span>
+    <span class="ambient-blob blob-cream"></span>
+  </div>
+  <div class="floating-hearts-layer" id="floating-hearts" aria-hidden="true"></div>
+  <div class="burst-layer" id="burst-layer" aria-hidden="true"></div>
+
+  <!-- Navegação discreta em formato de cápsula -->
+  <header class="site-header" id="topo">
+    <nav class="nav-pill" aria-label="Secções da página">
+      <a class="nav-brand" href="#topo" aria-label="Voltar ao início">
+        <svg class="icon-heart" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 21.1C10.9 20.1 2.5 13.1 2.5 7.9 2.5 4.8 4.9 2.5 7.9 2.5c1.7 0 3.2.8 4.1 2.1.9-1.3 2.4-2.1 4.1-2.1 3 0 5.4 2.3 5.4 5.4 0 5.2-8.4 12.2-9.5 13.2z" />
+        </svg>
+        <span>para ti</span>
+      </a>
+      <div class="nav-links">
+        <a href="#carinho">Palavras</a>
+        <a href="#abraco">Abraço</a>
+        <a href="#respira">Respira</a>
+        <a href="#para-ti">Nota</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================================================================
+         1. SECÇÃO INICIAL — Boas-vindas doces e coração pulsante
+         ================================================================ -->
+    <section class="hero section" aria-labelledby="titulo-principal">
+      <div class="hero-card">
+        <p class="eyebrow fade-in">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          feito devagarinho, com muito carinho
+        </p>
+
+        <!-- Coração principal que pulsa devagar (clicável para espalhar corações) -->
+        <div class="hero-heart-wrap fade-in">
+          <div class="hero-heart-stage">
+            <span class="pulse-ring ring-1" aria-hidden="true"></span>
+            <span class="pulse-ring ring-2" aria-hidden="true"></span>
+            <button
+              type="button"
+              class="hero-heart-btn"
+              id="hero-heart-btn"
+              aria-label="Clica no coração para receber mais corações"
+              title="Clica aqui ♡"
+            >
+              <svg class="hero-heart-svg" viewBox="0 0 120 110" aria-hidden="true">
+                <defs>
+                  <linearGradient id="heroHeartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#F2AEB3" />
+                    <stop offset="52%" stop-color="#D47481" />
+                    <stop offset="100%" stop-color="#B95D6D" />
+                  </linearGradient>
+                </defs>
+                <path
+                  fill="url(#heroHeartGrad)"
+                  d="M60 101.5C54.6 96.7 10 61.7 10 34.8 10 19.6 21.8 8 36.2 8c8.4 0 16 4.1 20.8 10.6L60 22.8l3-4.2C67.8 12.1 75.4 8 83.8 8 98.2 8 110 19.6 110 34.8c0 26.9-44.6 61.9-50 66.7z"
+                />
+                <!-- Pequeno brilho delicado dentro do coração -->
+                <path
+                  fill="rgba(255,255,255,0.45)"
+                  d="M27.5 29.5c1.8-6.4 6.6-10.4 13.1-11.2 1.6-.2 2.2 2.1.7 2.8-5.1 2.4-8.8 6-10.8 10.6-.7 1.6-3.5.1-3-2.2z"
+                />
+              </svg>
+            </button>
+          </div>
+          <span class="hero-heart-whisper" id="hero-heart-whisper" aria-live="polite">
+            toca no coração sempre que quiseres
+          </span>
+        </div>
+
+        <!-- ✨ PERSONALIZAR: o nome dela é preenchido automaticamente pelo script.js -->
+        <h1 id="titulo-principal" class="hero-title fade-in">
+          Olá, <span class="handwritten-accent" data-nome-dela>meu bem</span>
+        </h1>
+
+        <p class="hero-lead fade-in">
+          Se hoje o dia te estiver a pesar um bocadinho, fica aqui só um instante.
+          Não precisas de ter pressa para ficar bem, nem de fingir que está tudo leve
+          quando não está.
+        </p>
+
+        <p class="hero-sub fade-in">
+          És profundamente especial, mereces ternura nos dias bonitos e ainda mais
+          nos dias cinzentos. Este cantinho é só teu.
+        </p>
+
+        <div class="hero-actions fade-in">
+          <a href="#abraco" class="btn btn-primary" id="cta-abraco">
+            <svg class="btn-heart" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 21.1C10.9 20.1 2.5 13.1 2.5 7.9 2.5 4.8 4.9 2.5 7.9 2.5c1.7 0 3.2.8 4.1 2.1.9-1.3 2.4-2.1 4.1-2.1 3 0 5.4 2.3 5.4 5.4 0 5.2-8.4 12.2-9.5 13.2z" />
+            </svg>
+            <span>Quero um abraço</span>
+          </a>
+          <a href="#respira" class="btn btn-soft">Fazer uma pausa</a>
+        </div>
+
+        <a href="#carinho" class="scroll-cue" aria-label="Descer para ler as palavras boas">
+          <span>lê devagarinho</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6.5 9.5L12 15l5.5-5.5" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         2. SECÇÃO — Palavras boas e elogios sinceros (bilhetes com corações)
+         ================================================================ -->
+    <section class="section notes-section" id="carinho" aria-labelledby="titulo-carinho">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-tag">bilhetes para o coração</span>
+          <h2 id="titulo-carinho">Coisas verdadeiras que nunca devias esquecer</h2>
+          <p class="section-desc">
+            Quando a tristeza fala alto demais, ajuda lembrar as verdades gentis.
+            Toca em qualquer bilhete para o guardar contigo.
+          </p>
+        </div>
+
+        <!-- Os cartões são preenchidos a partir de script.js (fácil de editar!) -->
+        <div class="notes-grid" id="notes-grid"></div>
+
+        <p class="saved-notes-status reveal" id="saved-notes-status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         3. SECÇÃO — Botão interativo "Abre quando precisares de um abraço"
+         ================================================================ -->
+    <section class="section hug-section" id="abraco" aria-labelledby="titulo-abraco">
+      <div class="container container-narrow">
+        <div class="hug-card reveal">
+          <span class="corner-heart ch-tl" aria-hidden="true">♡</span>
+          <span class="corner-heart ch-tr" aria-hidden="true">♡</span>
+          <span class="corner-heart ch-bl" aria-hidden="true">♡</span>
+          <span class="corner-heart ch-br" aria-hidden="true">♡</span>
+
+          <div class="hug-envelope" id="hug-envelope" aria-hidden="true">
+            <svg viewBox="0 0 64 56">
+              <rect x="4" y="14" width="56" height="36" rx="8" fill="#FFF7F2" stroke="#E5B7BC" stroke-width="2" />
+              <path d="M6 19l24.2 16.8a3.2 3.2 0 003.6 0L58 19" fill="none" stroke="#E5B7BC" stroke-width="2" stroke-linecap="round" />
+              <path
+                class="envelope-seal"
+                d="M32 39.5c-.8-.7-7.8-6.4-7.8-11 0-2.6 2-4.5 4.4-4.5 1.5 0 2.7.7 3.4 1.9.7-1.2 1.9-1.9 3.4-1.9 2.4 0 4.4 1.9 4.4 4.5 0 4.6-7 10.3-7.8 11z"
+                fill="#C96F7B"
+              />
+            </svg>
+          </div>
+
+          <span class="section-tag">sempre à mão</span>
+          <h2 id="titulo-abraco">Precisas de um pouquinho de colo agora?</h2>
+          <p class="hug-intro">
+            Cada clique abre um lembrete gentil, um elogio sincero e uma pequena
+            chuva de corações feita só para te fazer sorrir.
+          </p>
+
+          <!-- Caixa onde aparece a mensagem aleatória -->
+          <div class="hug-message-box" id="hug-message-box" aria-live="polite">
+            <span class="hug-category" id="hug-category">prontinho para ti</span>
+            <p class="hug-message" id="hug-message">
+              Clica no botão aqui em baixo sempre que precisares de sentir que não
+              estás sozinha.
+            </p>
+          </div>
+
+          <button type="button" class="btn btn-hug" id="hug-btn">
+            <svg class="btn-heart" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 21.1C10.9 20.1 2.5 13.1 2.5 7.9 2.5 4.8 4.9 2.5 7.9 2.5c1.7 0 3.2.8 4.1 2.1.9-1.3 2.4-2.1 4.1-2.1 3 0 5.4 2.3 5.4 5.4 0 5.2-8.4 12.2-9.5 13.2z" />
+            </svg>
+            <span>Abre quando precisares de um abraço</span>
+          </button>
+
+          <p class="hug-meta" id="hug-counter">podes clicar as vezes que quiseres ♡</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         4. SECÇÃO — Pausa para respirar ("Inspira... Expira...")
+         ================================================================ -->
+    <section class="section breathe-section" id="respira" aria-labelledby="titulo-respira">
+      <div class="container container-narrow">
+        <div class="breathe-card reveal">
+          <span class="section-tag tag-lavender">pausa para respirar</span>
+          <h2 id="titulo-respira">Vamos abrandar só por um minuto?</h2>
+          <p class="section-desc">
+            Descontrai os ombros, larga o maxilar e acompanha o movimento suave do
+            coração. Por agora, não há mais nada que tenhas de resolver.
+          </p>
+
+          <div class="breathe-stage" id="breathe-stage" data-phase="ready">
+            <div class="breathe-halo halo-outer" aria-hidden="true"></div>
+            <div class="breathe-halo halo-mid" aria-hidden="true"></div>
+            <div class="breathe-core" id="breathe-core">
+              <svg class="breathe-heart" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21.1C10.9 20.1 2.5 13.1 2.5 7.9 2.5 4.8 4.9 2.5 7.9 2.5c1.7 0 3.2.8 4.1 2.1.9-1.3 2.4-2.1 4.1-2.1 3 0 5.4 2.3 5.4 5.4 0 5.2-8.4 12.2-9.5 13.2z" />
+              </svg>
+              <span class="breathe-label" id="breathe-label">Inspira...</span>
+              <span class="breathe-sub" id="breathe-sub">devagarinho</span>
+            </div>
+          </div>
+
+          <div class="breathe-controls">
+            <button type="button" class="btn btn-soft" id="breathe-toggle" aria-pressed="true">
+              Pausar respiração
+            </button>
+            <p class="breathe-count" id="breathe-count">
+              respira ao teu ritmo, sem pressão
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         5. SECÇÃO — Nota final cheia de carinho (carta personalizável)
+         ================================================================ -->
+    <section class="section letter-section" id="para-ti" aria-labelledby="titulo-nota">
+      <div class="container container-narrow">
+        <article class="letter-paper reveal">
+          <!-- Selo de cera em formato de coração no topo da carta -->
+          <div class="wax-seal" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 21.1C10.9 20.1 2.5 13.1 2.5 7.9 2.5 4.8 4.9 2.5 7.9 2.5c1.7 0 3.2.8 4.1 2.1.9-1.3 2.4-2.1 4.1-2.1 3 0 5.4 2.3 5.4 5.4 0 5.2-8.4 12.2-9.5 13.2z" />
+            </svg>
+          </div>
+
+          <p class="letter-date">uma nota escrita com carinho</p>
+
+          <!-- ✨ PERSONALIZAR: o nome dela vem de script.js (podes mudar "Para ti," para "Querida" se quiseres) -->
+          <h2 id="titulo-nota" class="letter-greeting">
+            Para ti, <span data-nome-dela>meu bem</span>,
+          </h2>
+
+          <div class="letter-body" id="letter-body">
+            <!-- ✨ PERSONALIZAR: podes editar os parágrafos da nota final diretamente abaixo -->
+            <p>
+              Sei que há dias em que tudo parece mais silencioso, mais pesado e
+              mais difícil de explicar. Não precisas de me dar respostas bonitas,
+              nem de esconder o que sentes para não incomodar.
+            </p>
+            <p>
+              És uma pessoa rara — daquelas que trazem calor aos sítios por onde
+              passam mesmo quando nem se apercebem. Eu tenho muita sorte em te ter
+              na minha vida, e vou estar sempre por perto: para conversar, para
+              rir das coisas pequenas ou simplesmente para te fazer companhia no
+              silêncio.
+            </p>
+            <p>
+              Dá um passo pequenino de cada vez. Cuida bem de ti hoje. E nunca
+              duvides disto: mesmo nos dias nublados, continuas a ser muito amada
+              e imensamente importante.
+            </p>
+          </div>
+
+          <div class="letter-signature">
+            <span>Com todo o carinho do mundo,</span>
+            <!-- ✨ PERSONALIZAR: o teu nome vem de script.js -->
+            <strong class="signature-name" data-meu-nome>Quem te quer muito bem</strong>
+            <div class="signature-hearts" aria-hidden="true">
+              <span>♥</span>
+              <span>♡</span>
+              <span>♥</span>
+            </div>
+          </div>
+
+          <div class="letter-action">
+            <button type="button" class="btn btn-primary" id="final-hug-btn">
+              <span>Aceitar este abraço apertado</span>
+            </button>
+            <p class="final-hug-note" id="final-hug-note" aria-live="polite"></p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Feito com carinho para <span data-nome-dela>meu bem</span>
+      <span class="footer-heart" aria-hidden="true">♡</span>
+    </p>
+    <a href="#topo" class="back-to-top">Voltar ao topo ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
